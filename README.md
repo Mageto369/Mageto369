@@ -17,6 +17,7 @@ Currently shipping MVPs and infrastructure across agriculture, healthcare access
 ### 🔗 Connect
 
 - Website: [Your Website]
-- X / Twitter: [Your handle]
+- X / : @JavanNyachio
 - LinkedIn: [Your LinkedIn]
-- Email: [Your email]
+- Email: [jmnyachio@gmail.com
+- @Jx
