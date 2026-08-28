@@ -6,18 +6,19 @@ Software Engineer · Building products across AgriTech, HealthTech & FinTech
 
 ---
 
-### 🚀 What I'm building
+🚀 What I'm building
 
 Currently shipping MVPs and infrastructure across agriculture, healthcare access, and fintech — with a focus on practical, deployable products rather than side projects.
 
-### 📊 GitHub Stats
+📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mageto369&show_icons=true&theme=default) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mageto369&layout=compact)
 
-### 🔗 Connect
+#🔗 Connect
 
-- Website: [Your Website]
+
 - X / : @JavanNyachio
-- LinkedIn: [Your LinkedIn]
+
 - Email: [jmnyachio@gmail.com
+  
 - @Jx
